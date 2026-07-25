@@ -6,7 +6,8 @@ This is an AI-assisted data analysis Copilot that helps users dive into a datase
 ## Features 
 The main features of this AI agent are the ability to utilize it as a normal chatbot in the field of data analysis, as well as the ability to ask questions regarding a specific dataset that a user may be interested in. In the background of the agent, 2 other engine tools help in recognizing the user's needs: a recommender and a profiler. The profiler creates a profile out of the uploaded dataset that makes the data readable by the AI, so that it can make recommendations based on it. It reads its categorical and numerical data and looks at all the features involved in the dataset. The recommender gives useful knowledge and statistical visualization based on the profile made for what would be most useful for the user based on the prompt entered. These two features allow for in-depth analysis to be done according to the user's needs and wants. 
 
-## Paths #### (already in the data_copilot folder)
+## Paths
+(already in the data_copilot folder)
 - Path to source code directory (``cd src``)
 - Path to test directory(``cd tests``)
 - Path to the requirement specification and design document is in the root of the project folder and can be found in the file called (``requirement_specification.md``)
