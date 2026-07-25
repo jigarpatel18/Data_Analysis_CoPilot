@@ -17,7 +17,7 @@ The entire project starts from first the Presentation Layer, which is located in
 
 
 ## Installation 
-1. To begin with, dowload the project folder to you local device. Then is your IDE (recommened VS code) of choice, you must create a virtual enviorment first. So run (``source .venv/bin/activate``)
+1. To begin with, dowload the project folder to your local device or you can clone this repositiory into your workspace. Then is your IDE (recommened VS code) of choice, you must create a virtual enviorment first. So run (``source .venv/bin/activate``)
 2. The installation required to run this agent are all listed within requirements.txt. With the virtual envirment activated, run (``pip install -r requirements.txt``). This installs pandas, numpy, google-genai, python-dotenv, gspread, and oauth2client. 
 3. You will need to configure your own Gemini API key for the gemeini model you will be using and also get google sheets credentials. The .env.example is provided, which will need to be renamed to (``.env``) for where you can add the Gemini API key and the Google Spreadsheets name (recommended data-analysis-copilot) because that is used in the code, but can changed in storage_handler.py. When creating the folder for google spreadsheets credentials, copy the credential info and paste it into the (``service_account.example.json``) file in the project folder, which you will need to rename to (``service_account.json``) . Share the googlesheets spreadsheet with the email given from the credential and turn on editor mode. 
 4. The dataset folder already has some example datasets to use, but before prompting, add any datasests you want to use in their before running the program. 
