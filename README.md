@@ -29,11 +29,11 @@ Once all the above steps are completed, you run the program with (``python3 -m s
 
 
 ## Running Tests
-To run all the checks and tests on the agent's program, you can run them through their folder groups. From the project root, run (``pytest tests/storage/test_storage.py``) to run the storage layer tests. To run the Interface layer tests, run (``pytest tests/interface/test_interface.py``). And to run the engine layer and the helping files, run (``pytest tests/engine/ -v``)
+To run all the checks and tests on the agent's program, you can run them through their folder groups. From the project root, run (``pytest tests/storage/test_storage.py``) to run the storage layer tests. To run the Interface layer tests, run (``pytest tests/interface/test_interface.py``). And to run the engine layer and the helper files, run (``pytest tests/engine/ -v``)
 
 
 ## Demo Video
-This is the link to the demo video on the complete start-up of integrating this agent into your own environment: 
+This is the link to the demo video on the complete start-up of integrating this agent into your own environment:
 
 https://drive.google.com/file/d/1AKewAia0lhMq9IesjLVFh1DTLNniI8kA/view?usp=sharing 
 
